@@ -3,7 +3,7 @@
 ## Overview  
 This project demonstrates the potential of AI in multidisciplinary medicine by using specialized LLM-based AI agents to analyze complex medical cases. Each agent focuses on a specific medical field, integrates insights, and provides personalized treatment recommendations. The results are combined and summarized for comprehensive health assessments.
 
----
+-----
 
 ## Current Version Features  
 ### AI Agents:  
